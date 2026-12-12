@@ -1,6 +1,6 @@
 ---
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
-name: my-noctalia-os
+name: noctaliaOS
 description: Fedora Atomic voi Umbriel, Noctalia, ASUS ROG, NVIDIA va Fcitx5-Lotus
 
 base-image: ghcr.io/blue-build/base-images/fedora-base-nvidia-open
@@ -30,6 +30,9 @@ modules:
         - luciole-nightly
         - gvfs
         - gvfs-smb
+        - gvfs-mtp
+        - gvfs-archive
+        - gvfs-afc
         - polkit
         - xwayland-satellite
 
