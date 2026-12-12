@@ -80,9 +80,6 @@ modules:
         scope: system
         repo:
           title: Flathub (System)
-        install:
-          - org.mozilla.firefox
-          - com.github.tchx84.Flatseal
       - scope: user
         repo:
           title: Flathub (User)
