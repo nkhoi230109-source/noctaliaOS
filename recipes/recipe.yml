@@ -77,14 +77,4 @@ modules:
         - greetd.service
         - power-profiles-daemon.service
 
-  - type: default-flatpaks
-    configurations:
-      - notify: true
-        scope: system
-        repo:
-          title: Flathub (System)
-      - scope: user
-        repo:
-          title: Flathub (User)
-
   - type: signing
