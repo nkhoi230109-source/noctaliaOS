@@ -31,7 +31,6 @@ modules:
         - gvfs
         - gvfs-smb
         - gvfs-mtp
-        - gvfs-archive
         - gvfs-afc
         - polkit
         - xwayland-satellite
