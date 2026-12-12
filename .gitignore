@@ -3,3 +3,7 @@ cosign.private
 /Containerfile
 *.iso
 *.iso-CHECKSUM
+
+# Local ISO builds
+iso/output/
+*.iso

@@ -37,6 +37,7 @@ modules:
         - gvfs-afc
         - polkit
         - xwayland-satellite
+        - gnome-keyring
 
         - kitty
         - nwg-look
@@ -46,6 +47,8 @@ modules:
         - curl
         - btop
         - nvtop
+        - imv
+        - mpv
 
         - asusctl
         - asusctl-rog-gui
