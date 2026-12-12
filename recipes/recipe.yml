@@ -25,6 +25,9 @@ modules:
         - noctalia
         - umbriel
         - xdg-desktop-portal-umbriel
+        - xdg-desktop-portal-gtk
+        - xdg-user-dirs
+        - xdg-utils
         - noctalia-greeter
         - greetd
         - luciole-nightly
