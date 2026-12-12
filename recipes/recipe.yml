@@ -14,6 +14,7 @@ modules:
 
   - type: dnf
     repos:
+      nonfree: rpmfusion
       keys:
         - https://fcitx5-lotus.pages.dev/pubkey.gpg
       files:
