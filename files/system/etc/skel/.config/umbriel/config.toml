@@ -158,7 +158,7 @@ numlock_toggle = true
 "Mod+Return" = { action = "spawn kitty", repeat = false }
 "Mod" = "spawn noctalia msg panel-toggle launcher"
 "Mod+Q" = { action = "window-close", repeat = false } 
-"Mod+B" = "spawn flatpak run org.mozilla.firefox"
+"Mod+B" = "spawn firefox"
 "Mod+Shift+W" = "spawn noctalia msg panel-toggle wallpaper"
 "Mod+D" = "spawn noctalia msg panel-toggle control-center"
 "Mod+S" = "spawn noctalia msg settings-toggle"
