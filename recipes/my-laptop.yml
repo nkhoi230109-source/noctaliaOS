@@ -1,0 +1,19 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+name: my-laptop
+description: NoctaliaOS cho laptop ASUS ROG + NVIDIA Open
+
+base-image: ghcr.io/blue-build/base-images/fedora-base-nvidia-open
+image-version: latest
+
+modules:
+  - from-file: common.yml
+
+  - type: dnf
+    install:
+      packages:
+        - asusctl
+        - asusctl-rog-gui
+        - intel-media-driver
+
+  - type: signing

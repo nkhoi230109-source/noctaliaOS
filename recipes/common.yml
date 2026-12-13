@@ -1,11 +1,5 @@
 ---
-# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
-name: noctaliaos
-description: Fedora Atomic voi Umbriel, Noctalia, ASUS ROG, NVIDIA va Fcitx5-Lotus
-
-base-image: ghcr.io/blue-build/base-images/fedora-base-nvidia-open
-image-version: latest
-
+# yaml-language-server: $schema=https://schema.blue-build.org/module-list-v1.json
 modules:
   - type: files
     files:
@@ -50,10 +44,6 @@ modules:
         - imv
         - mpv
 
-        - asusctl
-        - asusctl-rog-gui
-        - intel-media-driver
-
         - fcitx5
         - fcitx5-configtool
         - fcitx5-gtk
@@ -76,5 +66,3 @@ modules:
       enabled:
         - greetd.service
         - power-profiles-daemon.service
-
-  - type: signing

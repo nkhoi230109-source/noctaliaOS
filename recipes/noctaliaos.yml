@@ -1,0 +1,11 @@
+---
+# yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
+name: noctaliaos
+description: NoctaliaOS Generic (Fedora Base + RPM Fusion + Noctalia)
+
+base-image: ghcr.io/blue-build/base-images/fedora-base
+image-version: latest
+
+modules:
+  - from-file: common.yml
+  - type: signing
