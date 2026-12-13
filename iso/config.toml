@@ -1,7 +1,7 @@
 [customizations.installer.kickstart]
 contents = """
 graphical
-%post --erroronfail
+%post
 systemctl set-default graphical.target
 bootc switch --mutate-in-place --transport registry ghcr.io/nkhoi230109-source/noctaliaos:latest
 %end
