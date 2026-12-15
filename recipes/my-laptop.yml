@@ -1,13 +1,40 @@
 ---
 # yaml-language-server: $schema=https://schema.blue-build.org/recipe-v1.json
 name: my-laptop
-description: NoctaliaOS cho laptop ASUS ROG + NVIDIA Open
+description: Fedora Atomic
 
-base-image: ghcr.io/blue-build/base-images/fedora-base-nvidia-open
+base-image: ghcr.io/blue-build/base-images/fedora-kinoite-nvidia-open
 image-version: latest
 
 modules:
-  - from-file: common.yml
+  - type: dnf
+    repos:
+      nonfree: rpmfusion
+      keys:
+        - https://fcitx5-lotus.pages.dev/pubkey.gpg
+      files:
+        - https://github.com/terrapkg/subatomic-repos/raw/main/terra.repo
+        - https://fcitx5-lotus.pages.dev/rpm/fedora/fcitx5-lotus.repo
+    install:
+      packages:
+        - neovim
+        - wget
+        - curl
+
+        # Bộ gõ
+        - fcitx5
+        - fcitx5-configtool
+        - fcitx5-gtk
+        - fcitx5-qt
+        - fcitx5-lotus
+
+    # asusctl phụ thuộc power-profiles-daemon, xung đột với tuned-ppd
+    replace:
+      - from-repo: fedora
+        packages:
+          - old: tuned-ppd
+            new: power-profiles-daemon
+        allow-erasing: true
 
   - type: dnf
     install:
@@ -15,5 +42,21 @@ modules:
         - asusctl
         - asusctl-rog-gui
         - intel-media-driver
+
+  - type: dnf
+    remove:
+      packages:
+        - plasma-discover
+        - plasma-discover-notifier
+        - plasma-discover-rpm-ostree
+        - plasma-discover-flatpak
+        - plasma-discover-kns
+        - firefox
+        - firefox-langpacks
+
+  - type: systemd
+    system:
+      enabled:
+        - power-profiles-daemon.service
 
   - type: signing
