@@ -20,6 +20,7 @@ modules:
         - neovim
         - wget
         - curl
+        - kitty
 
         # Bộ gõ
         - fcitx5
